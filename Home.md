@@ -1,1 +1,2 @@
-Welcome to the RedirectPage wiki!
+# RedirectPage
+GitHub Pagesで静的サイトを公開し、JavaScriptで特定のページにリダイレクトするページ群。

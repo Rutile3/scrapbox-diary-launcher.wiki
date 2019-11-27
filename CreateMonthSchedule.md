@@ -1,8 +1,8 @@
 # CreateMonthSchedule
-[CreateMonthSchedule](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/RutileDiary/CreateMonthSchedule)は[Scrapbox](https://scrapbox.io/product)に月予定表を作成するようリダイレクトするページです。
+[CreateMonthSchedule](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/RutileDiary/CreateMonthSchedule)は[Scrapbox](https://scrapbox.io/product)に月予定表を作成するようリダイレクトするページです。  
 
 ## URLパラメータ
-`https://rutile3.github.io/ ~中略~ /CreateMonthSchedule.html?project_url=RutileDiary&yymm=1901`
+` ~前略~ ?project_url=RutileDiary&yymm=1901`
 ### project_url
 月予定表を作成するプロジェクト。  
 上記の例では「RutileDiary」というプロジェクトに月予定表を作成しています。  
@@ -31,3 +31,5 @@ scrapbox.PageMenu.addItem({
   })()
 })
 ```
+#### 実行結果
+![Scrapboxのドキュメントアイコンから月予定表を作成](https://i.gyazo.com/9cb49db53b63da4eabe560ac2728f00d.gif)

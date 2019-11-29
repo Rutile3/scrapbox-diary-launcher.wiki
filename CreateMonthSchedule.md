@@ -18,7 +18,7 @@
 ### ブックマークレットから今月の月予定表を作成
 次のリンクは今月の月予定表を作成します。  
 リンクをブラウザのブックマークツールバーにドラッグアンドドロップすることにより、ブックマークレットとして使用できます。  
-[月予定表の作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/CreateMonthSchedule/CreateMonthSchedule.html?project_url=RutileDiary)
+[月予定表を作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/CreateMonthSchedule/CreateMonthSchedule.html?project_url=RutileDiary)
 #### 実行結果
 ![ブックマークレットから今月の月予定表を作成](https://i.gyazo.com/9c43845499c57e1ef0582edb9ae90dcc.gif)
 ### Scrapboxのドキュメントアイコンに「月予定表を作成」を追加
@@ -29,7 +29,7 @@ scrapbox.PageMenu.addItem({
   title: () => "月予定を作成",
   onClick: () => (function () {
     const today = new Date();
-    const today_yy = ("" + today.getFullYear()).slice(-2);
+    const today_yy = (""  + (today.getFullYear() )).slice(-2);
     const today_mm = ("0" + (today.getMonth() + 1)).slice(-2);
     const yymm = window.prompt("", today_yy + today_mm);
     if (yymm === null) return; // キャンセルボタン押下時

@@ -17,10 +17,10 @@
 ## 使用例
 ### ブックマークレットから今月の月予定表を作成
 次のリンクは今月の月予定表を作成します。  
-リンクをブラウザのブックマークツールバーにドラッグアンドドロップすることによりブックマークレットとして使用できます。
-[月予定表の作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/ShowMonthSchedule/ShowMonthSchedule.html?project_url=RutileDiary)
+リンクをブラウザのブックマークツールバーにドラッグアンドドロップすることにより、ブックマークレットとして使用できます。  
+[月予定表の作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/CreateMonthSchedule/CreateMonthSchedule.html?project_url=RutileDiary)
 #### 実行結果
-![要画像](#)
+![ブックマークレットから今月の月予定表を作成](https://i.gyazo.com/9c43845499c57e1ef0582edb9ae90dcc.gif)
 ### Scrapboxのドキュメントアイコンに「月予定表を作成」を追加
 次のコードはScrapboxのPageMenu(ドキュメントアイコン)に「月予定表を作成」を追加し、入力ダイアログ（プロンプト）に入力された年月の月予定表を作成します。
 ```
@@ -41,4 +41,4 @@ scrapbox.PageMenu.addItem({
 })
 ```
 #### 実行結果
-![Scrapboxのドキュメントアイコンから月予定表を作成](https://i.gyazo.com/9cb49db53b63da4eabe560ac2728f00d.gif)
+![Scrapboxのドキュメントアイコンにから月予定表を作成](https://i.gyazo.com/9cb49db53b63da4eabe560ac2728f00d.gif)

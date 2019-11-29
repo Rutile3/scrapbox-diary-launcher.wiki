@@ -1,21 +1,26 @@
 # CreateMonthSchedule
 [CreateMonthSchedule](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/RutileDiary/CreateMonthSchedule)は[Scrapbox](https://scrapbox.io/product)に月予定表を作成するようリダイレクトするページです。  
 
-
 ## URLパラメータ
-` ~前略~ ?project_url=RutileDiary&yymm=1901`
-
+```
+ ~前略~ ?project_url=RutileDiary&yymm=1901
+```
 ### project_url
 月予定表を作成するプロジェクト。  
 上記の例では「RutileDiary」というプロジェクトに月予定表を作成しています。  
 未指定の場合は「RutileTest」というプロジェクトに月予定表を作成します。 
- 
 ### yymm
 作成する月予定表の年月。「yymm」形式で指定します。  
 上記の例では2019年1月の月予定表を作成しています。  
 未指定の場合は現在の年月の月予定表を作成します。
 
 ## 使用例
+### ブックマークレットから今月の月予定表を作成
+次のリンクは今月の月予定表を作成します。  
+リンクをブラウザのブックマークツールバーにドラッグアンドドロップすることによりブックマークレットとして使用できます。
+[月予定表の作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/ShowMonthSchedule/ShowMonthSchedule.html?project_url=RutileDiary)
+#### 実行結果
+![要画像](#)
 ### Scrapboxのドキュメントアイコンに「月予定表を作成」を追加
 次のコードはScrapboxのPageMenu(ドキュメントアイコン)に「月予定表を作成」を追加し、入力ダイアログ（プロンプト）に入力された年月の月予定表を作成します。
 ```

@@ -1,5 +1,5 @@
 # ShowToday
-[ShowToday](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/RutileDiary/ShowToday)は[Scrapbox](https://scrapbox.io/product)の日記を表示するようリダイレクトするページです。  
+[ShowToday](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/Diary/ShowToday)は[Scrapbox](https://scrapbox.io/product)の日記を表示するようリダイレクトするページです。  
 
 
 ## URLパラメータ

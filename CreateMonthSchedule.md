@@ -1,5 +1,5 @@
 # CreateMonthSchedule
-[CreateMonthSchedule](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/RutileDiary/CreateMonthSchedule)は[Scrapbox](https://scrapbox.io/product)に月予定表を作成するようリダイレクトするページです。  
+[CreateMonthSchedule](https://github.com/Rutile3/RedirectPage/tree/master/Scrapbox/Diary/CreateMonthSchedule)は[Scrapbox](https://scrapbox.io/product)に月予定表を作成するようリダイレクトするページです。  
 
 ## URLパラメータ
 ```

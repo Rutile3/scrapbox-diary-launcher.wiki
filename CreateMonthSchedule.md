@@ -26,7 +26,7 @@
 ```
 // PageMenu(ドキュメントアイコン)に「月予定表を作成」を追加
 scrapbox.PageMenu.addItem({
-  title: () => "月予定を作成",
+  title: () => "月予定表を作成",
   onClick: () => (function () {
     const today = new Date();
     const today_yy = (""  + (today.getFullYear() )).slice(-2);

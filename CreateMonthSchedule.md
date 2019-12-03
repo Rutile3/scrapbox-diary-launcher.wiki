@@ -16,29 +16,39 @@
 
 ## 使用例
 ### ブックマークレットから今月の月予定表を作成
-次のリンクは今月の月予定表を作成します。  
+次のリンクは「RutileDiary」プロジェクトに今月の月予定表を作成します。  
 リンクをブラウザのブックマークツールバーにドラッグアンドドロップすることにより、ブックマークレットとして使用できます。  
-[月予定表を作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/CreateMonthSchedule/CreateMonthSchedule.html?project_url=RutileDiary)
+[今月の月予定表を作成](https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/CreateMonthSchedule/CreateMonthSchedule.html?project_url=RutileDiary)
 #### 実行結果
-![ブックマークレットから今月の月予定表を作成](https://i.gyazo.com/9c43845499c57e1ef0582edb9ae90dcc.gif)
+![ブックマークレットから今月の月予定表を作成](https://i.gyazo.com/1ab03980ba67f241c9c682f5397fda32.gif)
 ### Scrapboxのドキュメントアイコンに「月予定表を作成」を追加
 次のコードはScrapboxのPageMenu(ドキュメントアイコン)に「月予定表を作成」を追加し、入力ダイアログ（プロンプト）に入力された年月の月予定表を作成します。
 ```
-// PageMenu(ドキュメントアイコン)に「月予定表を作成」を追加
+// プロジェクト名を取得します。
+const getProjectUrl = () => {
+  const href_tmp = location.href;
+  return href_tmp.substring(20, href_tmp.lastIndexOf("/"));
+}
+
+// 日付を「yymm」形式で取得します。
+const getYYMM = (date) => {
+    const yy = (""  + (date.getFullYear() )).slice(-2);
+    const mm = ("0" + (date.getMonth() + 1)).slice(-2);
+    return yy + mm;
+}
+
+// PageMenu(ドキュメントアイコン)に「月予定表を作成」を追加します。
 scrapbox.PageMenu.addItem({
   title: () => "月予定表を作成",
   onClick: () => (function () {
-    const today = new Date();
-    const today_yy = (""  + (today.getFullYear() )).slice(-2);
-    const today_mm = ("0" + (today.getMonth() + 1)).slice(-2);
-    const yymm = window.prompt("", today_yy + today_mm);
+    const yymm = window.prompt("", getYYMM(new Date()));
     if (yymm === null) return; // キャンセルボタン押下時
 
     const url = "https://rutile3.github.io/RedirectPage/Scrapbox/RutileDiary/CreateMonthSchedule/CreateMonthSchedule.html";
-    const parameter = "?yymm=" + yymm + "&project_url=RutileDiary";
+    const parameter = "?yymm=" + yymm + "&project_url=" + getProjectUrl();
     location.href = url + parameter;
   })()
 })
 ```
 #### 実行結果
-![Scrapboxのドキュメントアイコンにから月予定表を作成](https://i.gyazo.com/9cb49db53b63da4eabe560ac2728f00d.gif)
+![Scrapboxのドキュメントアイコンにから月予定表を作成](##)
